@@ -1,0 +1,590 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAI VEERABHADRA REAL ESTATES </title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f5f1eb;
+color:#111;
+overflow-x:hidden;
+transition:0.4s;
+}
+
+body.dark{
+background:#111;
+color:#fff;
+}
+
+header{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+position:relative;
+overflow:hidden;
+}
+
+.bg{
+position:absolute;
+width:600px;
+height:600px;
+border:1px solid rgba(200,169,107,0.15);
+border-radius:50%;
+animation:rotate 20s linear infinite;
+}
+
+.bg2{
+width:350px;
+height:350px;
+animation-direction:reverse;
+}
+
+@keyframes rotate{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+.hero{
+position:relative;
+z-index:2;
+max-width:850px;
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero h1{
+font-size:4rem;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.gold{
+color:#c8a96b;
+}
+
+.hero p{
+font-size:1.1rem;
+line-height:1.8;
+color:#666;
+margin-bottom:35px;
+}
+
+body.dark .hero p{
+color:#ccc;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 28px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.primary{
+background:#c8a96b;
+color:white;
+}
+
+.secondary{
+border:1px solid #111;
+color:#111;
+}
+
+body.dark .secondary{
+border:1px solid #fff;
+color:#fff;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.title{
+font-size:2.4rem;
+margin-bottom:20px;
+}
+
+.subtitle{
+max-width:700px;
+line-height:1.9;
+color:#666;
+}
+
+body.dark .subtitle{
+color:#bbb;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.card{
+padding:35px;
+background:white;
+border-radius:24px;
+box-shadow:0 15px 40px rgba(0,0,0,0.06);
+transition:0.4s;
+}
+
+body.dark .card{
+background:#1b1b1b;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:12px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.stat{
+padding:40px;
+background:white;
+border-radius:24px;
+text-align:center;
+}
+
+body.dark .stat{
+background:#1b1b1b;
+}
+
+.stat h2{
+font-size:2.7rem;
+color:#c8a96b;
+}
+
+.contact{
+background:#111;
+color:white;
+border-radius:30px;
+padding:60px;
+position:relative;
+overflow:hidden;
+}
+
+.contact::before{
+content:'';
+position:absolute;
+width:300px;
+height:300px;
+background:rgba(200,169,107,0.08);
+border-radius:50%;
+top:-100px;
+right:-100px;
+}
+
+.contact p{
+margin-top:15px;
+color:#ddd;
+}
+
+.toggle{
+position:fixed;
+top:20px;
+right:20px;
+background:#c8a96b;
+border:none;
+padding:12px 16px;
+border-radius:50px;
+cursor:pointer;
+font-weight:600;
+z-index:999;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+z-index:999;
+}
+
+.lang{
+margin-top:30px;
+padding:20px;
+background:rgba(200,169,107,0.08);
+border-radius:20px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+color:#777;
+}
+
+body.dark footer{
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.title{
+font-size:2rem;
+}
+
+.contact{
+padding:40px 25px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleDarkMode()">🌙 Mode</button>
+
+<a class="whatsapp" href="https://wa.me/919397609502" target="_blank">
+WhatsApp
+</a>
+
+<header>
+
+<div class="bg"></div>
+<div class="bg bg2"></div>
+
+<div class="hero">
+
+<h1>
+JAI VEERABHADRA <span class="gold">REAL ESTATES</span>
+</h1>
+
+<p>
+Helping families buy and sell properties with trust, simplicity, and genuine local guidance.
+</p>
+
+<div class="buttons">
+<a href="#contact" class="btn primary">Contact Us</a>
+<a href="https://wa.me/919397609502" class="btn secondary">WhatsApp</a>
+</div>
+
+<div class="lang">
+<h3>తెలుగు | English</h3>
+<p>
+మీ నమ్మకమైన రియల్ ఎస్టేట్ సేవలు • Trusted Local Property Services
+</p>
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="title">About Us</h2>
+
+<p class="subtitle">
+JAI VEERABHADRA REAL ESTATES  business has been serving local people with honesty and trust for years. We help families find plots, lands, and properties with simple and genuine guidance.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏡 Plot Sales</h3>
+<p>Trusted local plot guidance and property support.</p>
+</div>
+
+<div class="card">
+<h3>📍 Land Buying</h3>
+<p>Helping customers find the right land investments.</p>
+</div>
+
+<div class="card">
+<h3>🏢 Rentals</h3>
+<p>Rental support for homes and commercial spaces.</p>
+</div>
+
+<div class="card">
+<h3>💬 Consultation</h3>
+<p>Friendly property advice and local expertise.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Why Choose Us</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>200+</h2>
+<p>Happy Customers</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Trusted Local Service</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<p>📞 Phone: +91 9397609502</p>
+<p>💬 WhatsApp: +91 9397609502</p>
+<p>📍 Location: JALPALLY,HYD, India</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 JAI VEERABHADRA REAL ESTATES  • All Rights Reserved
+</footer>
+
+<script>
+
+function toggleDarkMode(){
+document.body.classList.toggle('dark');
+}
+
+</script>
+
+</body>
+</html>
+
+<!-- INTRO ANIMATION SECTION -->
+<div class="intro">
+
+    <div class="logo">
+        JAI VEERABHADRA
+        <span>REAL ESTATES</span>
+    </div>
+
+    <div class="line"></div>
+
+  <div class="tag">
+    PLOTS, LANDS, HOMES
+    <span>SALES & BUYING</span>
+</div>
+
+<style>
+
+.intro{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#050505,#111,#1a1407);
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+z-index:99999;
+text-align:center;
+animation:hideIntro 1s ease forwards;
+animation-delay:3s;
+}
+
+/* MAIN TEXT */
+
+.logo{
+font-size:4.5rem;
+font-weight:800;
+letter-spacing:5px;
+line-height:1.2;
+color:#c8a96b;
+opacity:0;
+transform:translateY(40px) scale(0.8);
+animation:logoAnim 1.8s ease forwards;
+text-shadow:0 0 25px rgba(200,169,107,0.4);
+}
+
+.logo span{
+display:block;
+font-size:3rem;
+color:white;
+margin-top:10px;
+letter-spacing:8px;
+}
+
+/* LINE */
+
+.line{
+width:0;
+height:4px;
+background:#c8a96b;
+border-radius:20px;
+margin-top:25px;
+opacity:0;
+
+/* STARTS ONLY AFTER LOGO COMPLETES */
+animation:lineGrow 1.0s ease forwards;
+animation-delay:1s;
+
+box-shadow:0 0 20px rgba(200,169,107,0.7);
+}
+
+/* TAG TEXT */
+
+.tag{
+position:relative;
+z-index:2;
+margin-top:28px;
+font-size:1rem;
+letter-spacing:3px;
+line-height:1.8;
+color:#ddd;
+opacity:0;
+animation:fadeTag 1.5s ease forwards;
+animation-delay:1.5s;
+padding:0 20px;
+}
+
+.tag span{
+display:block;
+margin-top:10px;
+font-size:1.2rem;
+font-weight:700;
+color:#c8a96b;
+letter-spacing:5px;
+}
+
+/* ANIMATIONS */
+
+@keyframes logoAnim{
+0%{
+opacity:0;
+transform:translateY(40px) scale(0.7);
+filter:blur(10px);
+}
+100%{
+opacity:1;
+transform:translateY(0) scale(1);
+filter:blur(0);
+}
+}
+
+@keyframes lineGrow{
+0%{
+width:0;
+opacity:1;
+}
+100%{
+width:300px;
+opacity:1;
+}
+}
+
+@keyframes fadeTag{
+0%{
+opacity:0;
+transform:translateY(20px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes hideIntro{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.logo{
+font-size:2.5rem;
+letter-spacing:2px;
+padding:0 20px;
+}
+
+.logo span{
+font-size:1.8rem;
+letter-spacing:4px;
+}
+
+.line{
+max-width:180px;
+}
+
+.tag{
+font-size:0.9rem;
+padding:0 20px;
+}
+
+}
+
+</style>
